@@ -3,6 +3,7 @@
 [![make.fun competition](https://make.fun/badge/u-bryanphan-restart-required-to-update-the-honest-one-38780de7.svg)](https://make.fun)
 [![make.fun rank](https://make.fun/badge/u-bryanphan-restart-required-to-update-the-honest-one-38780de7/23Cellos/restart-popup/rank.svg)](https://make.fun)
 [![make.fun reward](https://make.fun/badge/u-bryanphan-restart-required-to-update-the-honest-one-38780de7/23Cellos/restart-popup/reward.svg)](https://make.fun)
+Bounty: [Restart Required to Update: The Honest One-Line Popup](https://make.fun/bounty/u-bryanphan-restart-required-to-update-the-honest-one-38780de7)
 
 Entry for the make.fun bounty **Restart Required to Update: The Honest One-Line Popup**
 (`u-bryanphan-restart-required-to-update-the-honest-one-38780de7`).
